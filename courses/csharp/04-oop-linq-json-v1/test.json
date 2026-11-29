@@ -1,0 +1,14 @@
+{
+  "title": "C# — OOP, LINQ, JSON · ვარიანტი 1",
+  "badge": "ნორმალური",
+  "topics": [
+    "OOP",
+    "OOP-ის პრინციპები",
+    "LINQ",
+    "JSON",
+    "მოდელები და კავშირები"
+  ],
+  "duration": 60,
+  "questions": 30,
+  "points": 100
+}
