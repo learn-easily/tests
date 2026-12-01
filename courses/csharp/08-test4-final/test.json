@@ -1,0 +1,16 @@
+{
+  "title": "C# — ტესტი 4: საბოლოო",
+  "badge": "საბოლოო",
+  "topics": [
+    "ფაილები და JSON",
+    "async / await",
+    "Solution და Unit Testing",
+    "OOP",
+    "კოლექციები",
+    "LINQ",
+    "დელეგატები"
+  ],
+  "duration": 75,
+  "questions": 25,
+  "points": 100
+}
