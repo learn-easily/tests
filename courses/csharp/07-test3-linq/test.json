@@ -1,0 +1,18 @@
+{
+  "title": "C# — ტესტი 3: ენის ძალა და LINQ",
+  "badge": "ტესტი 3",
+  "topics": [
+    "static და enum",
+    "Guid და DateTime",
+    "Exceptions და null",
+    "Generics",
+    "კოლექციები",
+    "დელეგატები",
+    "LINQ",
+    "record",
+    "ავტორიზაცია"
+  ],
+  "duration": 60,
+  "questions": 20,
+  "points": 100
+}
