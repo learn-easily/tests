@@ -1,0 +1,17 @@
+{
+  "title": "SQL — საბოლოო ტესტი (PostgreSQL)",
+  "badge": "საბოლოო",
+  "topics": [
+    "ტიპები და წესები",
+    "CRUD",
+    "Foreign Key",
+    "ნორმალიზაცია",
+    "JOIN და UNION",
+    "აგრეგაცია და subquery",
+    "ინდექსი, ტრანზაქცია, VIEW",
+    "window functions"
+  ],
+  "duration": 60,
+  "questions": 25,
+  "points": 100
+}
