@@ -76,12 +76,13 @@ const courses = CATALOG.map((c, i) => ({ ...c, color: COLORS[i % COLORS.length],
 const card = c => t => {
   const href = `${c.slug}/${t.slug}/`;
   const topics = t.topics || [];
+  const task = t.kind === 'task';
   return `<article class="card" data-text="${esc((c.title + ' ' + t.title + ' ' + (t.badge || '') + ' ' + topics.join(' ')).toLowerCase())}">
-    <div class="top"><span class="lbl"><span class="num">ტესტი ${esc(t.num)}</span>${t.badge ? `<span class="badge">${esc(t.badge)}</span>` : ''}</span><span class="dur">⏱ ${t.duration} წთ</span></div>
+    <div class="top"><span class="lbl"><span class="num">${task ? 'პრაქტიკული' : 'ტესტი ' + esc(t.num)}</span>${t.badge ? `<span class="badge">${esc(t.badge)}</span>` : ''}</span>${t.duration ? `<span class="dur">⏱ ${t.duration} წთ</span>` : ''}</div>
     <a class="title" href="${href}">${esc(t.title)}</a>
     <div class="topics">${topics.map(x => `<span>${esc(x)}</span>`).join('')}</div>
-    <div class="stats"><span><b>${t.questions}</b> კითხვა</span><span><b>${t.points}</b> ქულა</span></div>
-    <a class="btn" href="${href}">▶ ტესტის დაწყება</a>
+    <div class="stats">${task ? `<span><b>${t.stages}</b> ნაბიჯი</span>${t.bonus ? '<span>+ ბონუსი</span>' : ''}` : `<span><b>${t.questions}</b> კითხვა</span><span><b>${t.points}</b> ქულა</span>`}</div>
+    <a class="btn" href="${href}">${task ? '📄 დავალების გახსნა' : '▶ ტესტის დაწყება'}</a>
   </article>`;
 };
 document.getElementById('courses').innerHTML = courses.map(c => `
