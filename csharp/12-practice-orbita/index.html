@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f3ee;--card:#fff;--ink:#1e2132;--muted:#6b6f80;--line:#e8e1d5;--accent:#6d28d9;--soft:#f1ebfd;
-  --ok:#0d9488;--okbg:#e6f6f4;--warn:#b45309;--warnbg:#fef3c7;--sans:"Noto Sans Georgian",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+  --okbg:#e6f6f4;--warn:#b45309;--warnbg:#fef3c7;--sans:"Noto Sans Georgian",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 var(--sans)}
 main{max-width:860px;margin:0 auto;padding:40px 20px 80px}
@@ -16,41 +16,45 @@ a.back{color:var(--muted);text-decoration:none;font-size:14px}
 a.back:hover{color:var(--accent)}
 .kicker{margin-top:18px;font:700 12px var(--mono);letter-spacing:.08em;color:var(--accent);text-transform:uppercase}
 h1{font-size:36px;line-height:1.2;margin:6px 0 10px;font-weight:800}
-.lead{font-size:18px;color:#3b3f52;margin:0 0 18px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
-.chips span{font:600 13px var(--sans);background:var(--soft);color:var(--accent);border-radius:999px;padding:4px 12px}
-section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-bottom:20px}
-h2{font-size:23px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
-h3{font-size:18px;margin:22px 0 8px}
-p{margin:0 0 12px}
-ul,ol{margin:0 0 12px;padding-left:22px}
+.lead{font-size:18px;color:#3b3f52;margin:0 0 24px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 28px;margin-bottom:18px}
+h2{font-size:22px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+p{margin:0 0 10px}
+ul{margin:0 0 10px;padding-left:22px}
 li{margin:4px 0}
 code{font:500 14px var(--mono);background:#f3efe8;border:1px solid var(--line);border-radius:6px;padding:1px 6px}
-pre{font:500 14px/1.6 var(--mono);background:#1e2132;color:#e7e9f3;border-radius:12px;padding:16px 18px;overflow:auto;margin:10px 0 14px}
-pre .c{color:#8b93b5;font-style:italic}
-pre .k{color:#c4a7ff}
-pre .s{color:#9be3a8}
-pre.out{background:#0f172a;color:#cbe6d9}
+pre{font:500 14px/1.6 var(--mono);background:#1e2132;color:#e7e9f3;border-radius:12px;padding:14px 18px;overflow:auto;margin:10px 0}
+pre .c{color:#8b93b5;font-style:italic} pre .k{color:#c4a7ff} pre .s{color:#9be3a8}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted)}
 .stage{border-left:5px solid var(--accent)}
 .stage.bonus{border-left-color:var(--warn)}
 .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;font:700 16px var(--mono);flex:none}
 .bonus .num{background:var(--warn)}
 .tag{font:700 12px var(--sans);background:var(--soft);color:var(--accent);border-radius:999px;padding:2px 10px;margin-left:auto;white-space:nowrap}
 .bonus .tag{background:var(--warnbg);color:var(--warn)}
-.box{border-radius:12px;padding:12px 16px;margin:12px 0}
-.box.ok{background:var(--okbg);border:1px solid #b4e3dc}
-.box.tip{background:var(--warnbg);border:1px solid #fcd34d}
-.box.why{background:var(--soft);border:1px solid #ddd0fa}
-.box b:first-child{display:block;margin-bottom:2px}
-table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:15.5px}
-th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:13px;color:var(--muted);font-weight:700}
+.why{color:#3b3f52}
+.ok{background:var(--okbg);border:1px solid #b4e3dc;border-radius:12px;padding:10px 14px;margin-top:10px}
 .check li{list-style:none;margin-left:-22px}
 .check li::before{content:"☐ ";color:var(--accent);font-weight:700}
-.map{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
-.map div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fcfaf7}
-.map b{font-family:var(--mono)}
-@media (max-width:640px){.map{grid-template-columns:1fr} section{padding:20px 18px} h1{font-size:28px}}
+details{margin-top:6px} summary{cursor:pointer;color:var(--accent);font-weight:700}
+.demo{padding:0;overflow:hidden;border:none;background:none}
+.term{background:#0f172a;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(15,23,42,.18)}
+.bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#1e293b;color:#94a3b8;font:500 13px var(--mono)}
+.bar i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.bar span{margin-left:8px}
+.screen{height:400px;overflow:auto;padding:16px 18px;font:500 15px/1.6 var(--mono);color:#e2e8f0;white-space:pre-wrap}
+.screen .u{color:#fbbf24} .screen .g{color:#4ade80} .screen .r{color:#f87171} .screen .h{color:#93c5fd;font-weight:700} .screen .m{color:#94a3b8}
+.start{display:grid;place-items:center;height:100%;text-align:center;color:#cbd5e1;font-family:var(--sans);white-space:normal}
+.inrow{display:flex;gap:8px;padding:10px 14px;background:#111827;border-top:1px solid #1f2937}
+.inrow input{flex:1;min-width:0;background:#0b1220;border:1px solid #334155;border-radius:8px;color:#fbbf24;font:600 15px var(--mono);padding:8px 10px;outline:none}
+.inrow input:focus{border-color:#a78bfa}
+.btn{font:700 15px var(--sans);border:none;border-radius:10px;padding:10px 18px;background:var(--accent);color:#fff;cursor:pointer}
+.btn:hover{filter:brightness(.92)}
+.btn.ghost{background:#334155}
+.demo-note{color:var(--muted);font-size:14.5px;margin:10px 4px 0}
+@media (max-width:640px){section{padding:18px} h1{font-size:28px} .screen{height:340px;font-size:13.5px}}
 </style>
 </head>
 <body><main>
@@ -58,242 +62,184 @@ th{font-size:13px;color:var(--muted);font-weight:700}
 <a class="back" href="../../">← ყველა ტესტი</a>
 <div class="kicker">C# · პრაქტიკული · OOP</div>
 <h1>🚀 ორბიტა — კოსმოსური სადგური</h1>
-<p class="lead">შენ კოსმოსური სადგურის უფროსი ხარ. სადგურმა <b>10 დღე</b> უნდა გაძლოს, სანამ დედამიწიდან ხომალდი მოვა. თუ საკვები გათავდა — ეკიპაჟი ვერ გადარჩება. ამ პატარა თამაშს შენ თვითონ დაწერ C#-ზე.</p>
-<div class="chips"><span>ინკაფსულაცია</span><span>მემკვიდრეობა</span><span>პოლიმორფიზმი</span><span>აბსტრაქცია</span><span>ინტერფეისი</span><span>მასივები</span></div>
+<p class="lead">დაწერე კონსოლის პატარა თამაში: სადგურმა <b>10 დღე</b> უნდა გაძლოს და საკვები არ უნდა გაუთავდეს. ჯერ ითამაშე დასრულებული ვერსია — <b>ზუსტად ასეთი უნდა გამოგივიდეს</b>.</p>
 
-<section>
-  <h2>🎯 რისთვისაა ეს დავალება</h2>
-  <p>OOP-ის ოთხი პრინციპი ცალ-ცალკე ისწავლე. ახლა ნახავ, როგორ მუშაობს ისინი <b>ერთად, ერთ პროგრამაში</b>. თითოეულს აქ თავისი ნამდვილი მიზეზი აქვს — არა „იმიტომ, რომ ასე უნდა“.</p>
-  <p>დავალება ნაბიჯებადაა დაყოფილი. <b>ყოველი ნაბიჯის ბოლოს პროგრამა ეშვება</b> — ასე მაშინვე დაინახავ, რომ მუშაობს. ნუ ჩქარობ: ჯერ ერთი ნაბიჯი დაასრულე, გაუშვი, მერე შემდეგზე გადადი.</p>
-  <div class="box tip"><b>💡 თუ გაგიჭირდა</b>ეს ნორმალურია — OOP ახლახან ისწავლე. გადახედე არენის კოდს (ლექციები 08–11): იქ ზუსტად იგივე ხერხები გამოვიყენეთ. ნაბიჯ 1–4 სავალდებულოა, ნაბიჯი 5 — მხოლოდ მათთვის, ვინც ადრე დაასრულებს.</div>
-</section>
-
-<section>
-  <h2>🎮 თამაშის წესები</h2>
-  <p>სადგურს ორი რესურსი აქვს:</p>
-  <table>
-    <tr><th>რესურსი</th><th>თავიდან</th><th>რისთვის</th></tr>
-    <tr><td>⚡ ენერგია</td><td>30</td><td>სათბურს სჭირდება და გაუმჯობესებას</td></tr>
-    <tr><td>🍞 საკვები</td><td>40</td><td>ეკიპაჟი ყოველ დღე <b>12</b>-ს ჭამს</td></tr>
-  </table>
-  <p>სადგურს ორი მოდული აქვს:</p>
-  <table>
-    <tr><th>მოდული</th><th>რას აკეთებს ყოველ დღე</th><th>გაუმჯობესება (40 ⚡)</th></tr>
-    <tr><td>⚛️ რეაქტორი</td><td>+20 ⚡</td><td>+10 ⚡ მეტს გამოიმუშავებს</td></tr>
-    <tr><td>🌱 სათბური</td><td>ხარჯავს 10 ⚡ და იძლევა +8 🍞 (ენერგია თუ არ კმარა — არაფერს იძლევა)</td><td>+4 🍞 მეტს გამოიმუშავებს</td></tr>
-  </table>
-  <p><b>ერთი დღე ასე მიდის:</b></p>
-  <ol>
-    <li>მოთამაშე ირჩევს: <b>1</b> — შემდეგი დღე, ან <b>2</b> — რომელიმე მოდულის გაუმჯობესება.</li>
-    <li>„შემდეგი დღისას“ ყველა მოდული მუშაობს, მერე ეკიპაჟი 12 საკვებს ჭამს და დღე იზრდება.</li>
-    <li>საკვები თუ <b>0</b> გახდა — წააგე. 10 დღე თუ გაძელი — მოიგე. 🎉</li>
-  </ol>
-  <div class="box why"><b>🤔 საინტერესო</b>თუ არაფერს გააუმჯობესებ, საკვები ზუსტად მე-10 დღეს გათავდება. ერთი სწორი გაუმჯობესება გადაგარჩენს — მაგრამ რომელი? ეს უკვე შენი, როგორც მოთამაშის, ამოცანაა.</div>
-  <p>ასე გამოიყურება თამაში კონსოლში:</p>
-<pre class="out">=== დღე 1 ===  ⚡ 30  🍞 40
-1) შემდეგი დღე  2) გაუმჯობესება (40 ⚡)
-&gt; 1
-რეაქტორი: +20 ⚡
-სათბური: -10 ⚡, +8 🍞
-=== დღე 2 ===  ⚡ 40  🍞 36
-1) შემდეგი დღე  2) გაუმჯობესება (40 ⚡)
-&gt; 2
-1) რეაქტორი: 20 ⚡ → 30 ⚡
-2) სათბური: 8 🍞 → 12 🍞
-&gt; 2
-გაუმჯობესდა!
-...</pre>
-</section>
-
-<section>
-  <h2>🗺️ რა კლასები გვექნება</h2>
-  <p>სანამ კოდს დაწერ, ნახე მთელი სურათი. სულ 5 ტიპია:</p>
-  <div class="map">
-    <div><b>Station</b><br>სადგური: ენერგია, საკვები, დღე. მონაცემს იცავს.</div>
-    <div><b>abstract Module</b><br>„მოდული“ საზოგადოდ. თვითონ არ იქმნება — მხოლოდ მშობელია.</div>
-    <div><b>Reactor : Module</b><br>ენერგიას გამოიმუშავებს.</div>
-    <div><b>Greenhouse : Module</b><br>ენერგიას ხარჯავს, საკვებს გამოიმუშავებს.</div>
-    <div><b>interface IUpgradeable</b><br>„შეუძლია გაუმჯობესება“ — ორივე მოდულს.</div>
-    <div><b>Program.cs</b><br>მენიუ და დღეების ციკლი.</div>
+<section class="demo">
+  <div class="term">
+    <div class="bar"><i style="background:#f87171"></i><i style="background:#fbbf24"></i><i style="background:#4ade80"></i><span>Orbita.exe — დასრულებული ვერსია</span></div>
+    <div class="screen" id="screen"><div class="start"><div><div style="font-size:42px">🚀</div><p>ითამაშე და ნახე, როგორ უნდა მუშაობდეს შენი პროგრამა.</p><button class="btn" id="play">▶ თამაშის დაწყება</button></div></div></div>
+    <form class="inrow" id="form" hidden><input id="inp" autocomplete="off" placeholder="ჩაწერე და დააჭირე Enter"><button class="btn" type="submit">Enter</button><button class="btn ghost" type="button" id="again">↺ თავიდან</button></form>
   </div>
-  <p>ყოველი კლასი — <b>ცალკე ფაილში</b> (<code>Station.cs</code>, <code>Module.cs</code>…), როგორც ლექციაზე ვაკეთებდით. <code>Program.cs</code> — top-level, <code>Main</code>-ის გარეშე.</p>
+  <p class="demo-note">💡 სცადე ჯერ ისე, რომ არაფერი გააუმჯობესო — ნახავ, რა მოხდება. მერე იპოვე, რომელი გაუმჯობესება გადაგარჩენს.</p>
+</section>
+
+<section>
+  <h2>🎮 წესები</h2>
+  <table>
+    <tr><th></th><th>თავიდან / ყოველ დღე</th><th>გაუმჯობესება (40 ⚡)</th></tr>
+    <tr><td>⚡ ენერგია</td><td>30-ით იწყება</td><td>—</td></tr>
+    <tr><td>🍞 საკვები</td><td>40-ით იწყება · ეკიპაჟი ყოველ დღე <b>12</b>-ს ჭამს</td><td>—</td></tr>
+    <tr><td>⚛️ რეაქტორი</td><td>+20 ⚡</td><td>+10 ⚡ მეტი</td></tr>
+    <tr><td>🌱 სათბური</td><td>−10 ⚡ → +8 🍞 (ენერგია თუ არ კმარა — არაფერს იძლევა)</td><td>+4 🍞 მეტი</td></tr>
+  </table>
+  <p style="margin-top:12px"><b>ერთი დღე:</b> მოდულები მუშაობენ → ეკიპაჟი ჭამს → შემდეგი დღე. საკვები 0 — წააგე; 10 დღე გაძელი — მოიგე.</p>
+</section>
+
+<section>
+  <h2>🧩 რა კლასებს დაწერ</h2>
+  <ul>
+    <li><code>Station</code> — სადგური: ენერგია, საკვები, დღე</li>
+    <li><code>abstract Module</code> — ყველა მოდულის მშობელი</li>
+    <li><code>Reactor</code> და <code>Greenhouse</code> — <code>Module</code>-ის შვილები</li>
+    <li><code>IUpgradeable</code> — „შეუძლია გაუმჯობესება“</li>
+  </ul>
+  <p>ყოველი კლასი — ცალკე ფაილში. ნაბიჯ-ნაბიჯ იარე და <b>ყოველი ნაბიჯის შემდეგ გაუშვი</b> პროგრამა.</p>
 </section>
 
 <section class="stage">
   <h2><span class="num">1</span> სადგური <span class="tag">ინკაფსულაცია</span></h2>
-  <p><b>პრობლემა:</b> თუ <code>Food</code> ყველასთვის ღიაა, პროგრამის ნებისმიერ ადგილას შეიძლება დაიწეროს <code>station.Food = 9999;</code> ან საკვები მინუსში ჩავიდეს. თამაში გაფუჭდება.</p>
-  <p><b>გამოსავალი:</b> რესურსები გარედან მხოლოდ <b>იკითხება</b>, ხოლო იცვლება მხოლოდ სადგურის <b>მეთოდებით</b>, რომლებშიც წესები წერია.</p>
-  <h3>რა უნდა გააკეთო</h3>
+  <p class="why">საკვები და ენერგია არავინ უნდა შეცვალოს პირდაპირ (<code>Food = 9999</code>) — მხოლოდ სადგურის მეთოდებით, რომლებიც წესებს იცავს.</p>
   <ul class="check">
-    <li>შექმენი კლასი <code>Station</code> სამი property-ით: <code>Energy</code> (30), <code>Food</code> (40), <code>Day</code> (1) — ყველა <code>{ get; private set; }</code></li>
-    <li><code>AddEnergy(int amount)</code> — ამატებს ენერგიას (უარყოფით რიცხვს არ იღებს)</li>
-    <li><code>UseEnergy(int amount)</code> — აკლებს ენერგიას და აბრუნებს <code>true</code>. თუ ენერგია არ კმარა — არაფერს აკლებს და აბრუნებს <code>false</code></li>
-    <li><code>AddFood(int amount)</code> და <code>EatFood(int amount)</code> — საკვები არასდროს ჩადის 0-ზე ქვემოთ</li>
-    <li><code>NextDay()</code> — <code>Day</code>-ს 1-ით ზრდის</li>
+    <li><code>Energy</code> = 30, <code>Food</code> = 40, <code>Day</code> = 1 — ყველა <code>{ get; private set; }</code></li>
+    <li><code>AddEnergy(int)</code>, <code>AddFood(int)</code>, <code>NextDay()</code></li>
+    <li><code>UseEnergy(int)</code> — თუ კმარა: აკლებს და აბრუნებს <code>true</code>; თუ არა: <code>false</code></li>
+    <li><code>EatFood(int)</code> — საკვები 0-ზე ქვემოთ არ ჩადის</li>
   </ul>
-  <h3>მინიშნება</h3>
-<pre><span class="k">class</span> Station
+  <details><summary>მინიშნება</summary>
+<pre><span class="k">public bool</span> UseEnergy(<span class="k">int</span> amount)
 {
-    <span class="k">public int</span> Energy { <span class="k">get</span>; <span class="k">private set</span>; } = 30;
-    <span class="c">// Food და Day — იგივენაირად</span>
-
-    <span class="k">public bool</span> UseEnergy(<span class="k">int</span> amount)
-    {
-        <span class="k">if</span> (amount &gt; Energy) <span class="k">return false</span>;   <span class="c">// არ კმარა — არაფერს ვცვლით</span>
-        Energy -= amount;
-        <span class="k">return true</span>;
-    }
-
-    <span class="c">// AddEnergy, AddFood, EatFood, NextDay — შენ დაწერე</span>
-}</pre>
-  <div class="box ok"><b>✅ შეამოწმე</b><code>Program.cs</code>-ში შექმენი სადგური და დაბეჭდე <code>station.Energy</code> და <code>station.Food</code> → <code>30 40</code>. მერე სცადე <code>station.Food = 999;</code> — ხაზი <b>წითლად</b> უნდა გაიხაზოს. სწორედ ეს გვინდოდა! წაშალე ის ხაზი.</div>
+    <span class="k">if</span> (amount &gt; Energy) <span class="k">return false</span>;
+    Energy -= amount;
+    <span class="k">return true</span>;
+}</pre></details>
+  <div class="ok">✅ <code>Program.cs</code>-ში <code>station.Food = 999;</code> წითლად უნდა გაიხაზოს.</div>
 </section>
 
 <section class="stage">
-  <h2><span class="num">2</span> მოდულები <span class="tag">მემკვიდრეობა + აბსტრაქცია</span></h2>
-  <p><b>პრობლემა:</b> რეაქტორსაც და სათბურსაც აქვს სახელი და ორივე „მუშაობს“ — მაგრამ სხვადასხვანაირად. საერთო კოდი ორჯერ რომ არ დავწეროთ, საჭიროა <b>მშობელი</b>. ამასთან, „უბრალოდ მოდული“ სადგურზე არ არსებობს — ის მხოლოდ იდეაა, ამიტომ მშობელი <code>abstract</code> იქნება.</p>
-  <h3>რა უნდა გააკეთო</h3>
+  <h2><span class="num">2</span> მოდულები <span class="tag">მემკვიდრეობა + abstract</span></h2>
+  <p class="why">ორივე მოდულს აქვს სახელი და ორივე „მუშაობს“, ოღონდ სხვანაირად. საერთო — მშობელში. „უბრალოდ მოდული“ კი არ არსებობს — ამიტომ <code>abstract</code>.</p>
   <ul class="check">
-    <li><code>abstract class Module</code>: property <code>Name</code> (<code>private set</code>), კონსტრუქტორი <code>Module(string name)</code> და abstract მეთოდი <code>Work(Station station)</code> — ტანის გარეშე</li>
-    <li><code>Reactor : Module</code>: property <code>Power</code> = 20. <code>Work</code> სადგურს <code>Power</code> ენერგიას უმატებს</li>
-    <li><code>Greenhouse : Module</code>: property <code>Harvest</code> = 8. <code>Work</code> ჯერ 10 ენერგიას ხარჯავს და <b>მხოლოდ თუ გამოუვიდა</b> — <code>Harvest</code> საკვებს უმატებს</li>
-    <li>ორივე შვილში <code>override ToString()</code> — მაგალითად <code>"რეაქტორი: +20 ⚡"</code></li>
+    <li><code>abstract class Module</code>: <code>Name</code>, კონსტრუქტორი, <code>abstract void Work(Station station)</code></li>
+    <li><code>Reactor : Module</code>: <code>Power</code> = 20; <code>Work</code> — სადგურს +<code>Power</code> ენერგია</li>
+    <li><code>Greenhouse : Module</code>: <code>Harvest</code> = 8; <code>Work</code> — <b>თუ</b> 10 ენერგია დაიხარჯა, +<code>Harvest</code> საკვები</li>
+    <li>ორივეში <code>override ToString()</code> — მაგ. <code>"რეაქტორი: +20 ⚡"</code></li>
   </ul>
-  <h3>მინიშნება</h3>
-<pre><span class="k">abstract class</span> Module
+  <details><summary>მინიშნება</summary>
+<pre><span class="k">public</span> Reactor() : <span class="k">base</span>(<span class="s">"რეაქტორი"</span>) { }
+
+<span class="k">public override void</span> Work(Station station)
 {
-    <span class="k">public string</span> Name { <span class="k">get</span>; <span class="k">private set</span>; }
-
-    <span class="k">public</span> Module(<span class="k">string</span> name)
-    {
-        Name = name;
-    }
-
-    <span class="k">public abstract void</span> Work(Station station);   <span class="c">// ყველა შვილი ვალდებულია დაწეროს</span>
-}
-
-<span class="k">class</span> Reactor : Module
-{
-    <span class="k">public int</span> Power { <span class="k">get</span>; <span class="k">private set</span>; } = 20;
-
-    <span class="k">public</span> Reactor() : <span class="k">base</span>(<span class="s">"რეაქტორი"</span>) { }   <span class="c">// სახელს მშობელს ვაძლევთ</span>
-
-    <span class="k">public override void</span> Work(Station station)
-    {
-        station.AddEnergy(Power);
-    }
-}
-
-<span class="c">// Greenhouse — შენ დაწერე. მინიშნება: if (station.UseEnergy(10)) { ... }</span></pre>
-  <div class="box ok"><b>✅ შეამოწმე</b>შექმენი რეაქტორი, გამოიძახე <code>reactor.Work(station)</code> და დაბეჭდე ენერგია → <code>50</code>. სცადე <code>new Module("x")</code> — წითელი ხაზი უნდა იყოს (abstract კლასის ობიექტი არ იქმნება).</div>
+    station.AddEnergy(Power);
+}</pre></details>
+  <div class="ok">✅ <code>new Module("x")</code> წითლად უნდა გაიხაზოს.</div>
 </section>
 
 <section class="stage">
-  <h2><span class="num">3</span> დღეების ციკლი <span class="tag">პოლიმორფიზმი</span></h2>
-  <p><b>პრობლემა:</b> მოდულები სხვადასხვა ტიპისაა. თითოეულისთვის ცალკე კოდი რომ დავწეროთ, ახალი მოდულის დამატება ყოველთვის ციკლის გადაკეთებას მოითხოვს.</p>
-  <p><b>გამოსავალი:</b> ყველა მოდული ჩავდოთ <b>ერთ მასივში</b> <code>Module[]</code> და ციკლით ყველას ვუთხრათ <code>Work</code>. C# თავად აირჩევს, რომლის <code>Work</code> შესრულდეს — რეაქტორის თუ სათბურის.</p>
-  <h3>რა უნდა გააკეთო <code>Program.cs</code>-ში</h3>
+  <h2><span class="num">3</span> დღეები <span class="tag">პოლიმორფიზმი</span></h2>
+  <p class="why">ყველა მოდული ერთ მასივში — და ერთი ციკლი ყველას ამუშავებს. თითოეული თავის <code>Work</code>-ს აკეთებს.</p>
   <ul class="check">
-    <li>შექმენი სადგური, რეაქტორი, სათბური და მასივი <code>Module[] modules = { reactor, greenhouse };</code></li>
-    <li><code>while</code> ციკლი: გრძელდება, სანამ <code>Day &lt;= 10</code> <b>და</b> <code>Food &gt; 0</code></li>
-    <li>ციკლის შიგნით: დაბეჭდე დღე და რესურსები → <code>foreach</code>-ით ყველა მოდულს <code>Work</code> და დაბეჭდე მოდული (<code>ToString</code>) → <code>EatFood(12)</code> → <code>NextDay()</code></li>
-    <li>ციკლის შემდეგ: თუ საკვები 0-ზე მეტია — „🎉 სადგური გადარჩა!“, თუ არა — „💀 საკვები გათავდა“</li>
+    <li><code>Module[] modules = { reactor, greenhouse };</code></li>
+    <li><code>while</code>, სანამ <code>Day &lt;= 10</code> და <code>Food &gt; 0</code>: დაბეჭდე დღე → ყველა მოდულს <code>Work</code> + დაბეჭდე → <code>EatFood(12)</code> → <code>NextDay()</code></li>
+    <li>ბოლოს: „🎉 სადგური გადარჩა!“ ან „💀 საკვები გათავდა“</li>
   </ul>
-  <h3>მინიშნება</h3>
-<pre><span class="k">while</span> (station.Day &lt;= 10 &amp;&amp; station.Food &gt; 0)
+  <details><summary>მინიშნება</summary>
+<pre><span class="k">foreach</span> (Module m <span class="k">in</span> modules)
 {
-    Console.WriteLine($<span class="s">"=== დღე {station.Day} ===  ⚡ {station.Energy}  🍞 {station.Food}"</span>);
-
-    <span class="k">foreach</span> (Module m <span class="k">in</span> modules)
-    {
-        m.Work(station);        <span class="c">// ერთი ხაზი — ყველა თავისებურად მუშაობს</span>
-        Console.WriteLine(m);   <span class="c">// აქ შენი ToString() მუშაობს</span>
-    }
-
-    <span class="c">// ეკიპაჟი ჭამს, შემდეგი დღე — შენ დაწერე</span>
-}</pre>
-  <div class="box ok"><b>✅ შეამოწმე</b>გაუშვი. თამაში თავისით 10 დღეს გაივლის და <b>მე-10 დღეს საკვები გათავდება</b> (40 → 36 → 32 → … → 0). თუ შენთან სხვანაირად მოხდა — შეამოწმე, სწორად მუშაობს თუ არა სათბური და <code>EatFood</code>.</div>
+    m.Work(station);
+    Console.WriteLine(m);
+}</pre></details>
+  <div class="ok">✅ გაუშვი: მე-10 დღეს საკვები უნდა გათავდეს (40 → 36 → 32 … → 0).</div>
 </section>
 
 <section class="stage">
-  <h2><span class="num">4</span> გაუმჯობესება და მენიუ <span class="tag">ინტერფეისი</span></h2>
-  <p><b>პრობლემა:</b> გადარჩენისთვის მოდულის გაუმჯობესება გვჭირდება. მაგრამ „გაუმჯობესება“ <b>უნარია</b>, და არა „მოდული“ — მომავალში შეიძლება იყოს მოდული, რომელიც არ უმჯობესდება, ან რამე სხვა, რაც მოდული არ არის, მაგრამ უმჯობესდება. ამიტომ ეს <code>Module</code>-ში კი არა, <b>ინტერფეისში</b> ჩავწეროთ: „არის“ — მემკვიდრეობა, „შეუძლია“ — ინტერფეისი.</p>
-  <h3>რა უნდა გააკეთო</h3>
+  <h2><span class="num">4</span> მენიუ და გაუმჯობესება <span class="tag">ინტერფეისი</span></h2>
+  <p class="why">გაუმჯობესება <b>უნარია</b> („შეუძლია“), არა მშობელი („არის“) — ამიტომ ინტერფეისი.</p>
   <ul class="check">
-    <li><code>interface IUpgradeable</code> ორი მეთოდით: <code>void Upgrade();</code> და <code>string UpgradeInfo();</code></li>
-    <li><code>Reactor : Module, IUpgradeable</code> — <code>Upgrade</code> ზრდის <code>Power</code>-ს 10-ით; <code>UpgradeInfo</code> აბრუნებს, მაგ. <code>"რეაქტორი: 20 ⚡ → 30 ⚡"</code></li>
-    <li><code>Greenhouse : Module, IUpgradeable</code> — <code>Upgrade</code> ზრდის <code>Harvest</code>-ს 4-ით</li>
-    <li><code>Program.cs</code>-ში მეორე მასივი: <code>IUpgradeable[] upgrades = { reactor, greenhouse };</code></li>
-    <li>ციკლის დასაწყისში მენიუ: <b>1</b> — შემდეგი დღე, <b>2</b> — გაუმჯობესება. „2“-ზე: ჩამოთვალე <code>upgrades</code>, მომხმარებელი ირჩევს ნომერს (<code>int.TryParse</code>), და თუ <code>station.UseEnergy(40)</code> გამოვიდა — <code>Upgrade()</code>, თუ არა — „ენერგია არ კმარა“</li>
-    <li>გაუმჯობესება დღეს <b>არ</b> ატარებს — მერე ისევ მენიუ ჩნდება (<code>continue</code>)</li>
+    <li><code>interface IUpgradeable</code>: <code>void Upgrade()</code> და <code>string UpgradeInfo()</code></li>
+    <li>ორივე მოდული: <code>: Module, IUpgradeable</code> (რეაქტორი +10, სათბური +4)</li>
+    <li><code>IUpgradeable[] upgrades = { reactor, greenhouse };</code></li>
+    <li>ყოველი დღის დასაწყისში მენიუ: <b>1</b> — შემდეგი დღე, <b>2</b> — გაუმჯობესება, სხვა — „აირჩიე 1 ან 2“</li>
+    <li>„2“: ჩამოთვალე, აარჩევინე ნომერი (<code>int.TryParse</code>), გადაიხადე 40 ⚡ (<code>UseEnergy</code>). გაუმჯობესება დღეს არ ატარებს</li>
   </ul>
-  <h3>მინიშნება</h3>
-<pre>Console.WriteLine(<span class="s">"1) შემდეგი დღე  2) გაუმჯობესება (40 ⚡)"</span>);
-<span class="k">string</span> choice = Console.ReadLine();
-
-<span class="k">if</span> (choice == <span class="s">"2"</span>)
+  <details><summary>მინიშნება</summary>
+<pre><span class="k">for</span> (<span class="k">int</span> i = 0; i &lt; upgrades.Length; i++)
 {
-    <span class="k">for</span> (<span class="k">int</span> i = 0; i &lt; upgrades.Length; i++)
-    {
-        Console.WriteLine($<span class="s">"{i + 1}) {upgrades[i].UpgradeInfo()}"</span>);
-    }
-
-    <span class="c">// წაიკითხე ნომერი TryParse-ით, შეამოწმე 1..upgrades.Length</span>
-    <span class="c">// if (station.UseEnergy(40)) upgrades[n - 1].Upgrade(); else ...</span>
-
-    <span class="k">continue</span>;   <span class="c">// დღე არ გადის — ისევ მენიუ</span>
-}
-
-<span class="c">// აქ — მე-3 ნაბიჯის კოდი (მოდულები მუშაობენ, ჭამა, NextDay)</span></pre>
-  <div class="box ok"><b>✅ შეამოწმე</b>ითამაშე! თუ არაფერს გააუმჯობესებ — წააგებ. სცადე სხვადასხვა გაუმჯობესება და იპოვე, რომელი გადაგარჩენს. პირველ დღეს ენერგია 30-ია — „ენერგია არ კმარა“ უნდა დაიწეროს.</div>
+    Console.WriteLine($<span class="s">"{i + 1}) {upgrades[i].UpgradeInfo()}"</span>);
+}</pre></details>
+  <div class="ok">✅ შენი თამაში ზემოთ მოცემულივით უნდა მუშაობდეს.</div>
 </section>
 
 <section class="stage bonus">
-  <h2><span class="num">5</span> ბონუსი — თუ დრო დაგრჩა <span class="tag">არასავალდებულო</span></h2>
-  <p>აირჩიე ერთი ან რამდენიმე:</p>
+  <h2><span class="num">5</span> ბონუსი <span class="tag">თუ დრო დაგრჩა</span></h2>
   <ul>
-    <li><b>🔬 ლაბორატორია</b> — ახალი <code>Lab : Module</code>: ხარჯავს 5 ⚡ და სადგურს <code>Science</code> ქულას უმატებს. <b>არ</b> უმჯობესდება — ანუ <code>IUpgradeable</code> არ აქვს. დაამატე მხოლოდ <code>modules</code> მასივში და ნახე: ციკლი საერთოდ არ შეგიცვლია! (ეს არის პოლიმორფიზმის ძალა.)</li>
-    <li><b>☄️ მეტეორი</b> — ყოველ დღე <code>Random</code>-ით 20%-იანი შანსი, რომ მეტეორი 15 ენერგიას წაიღებს.</li>
-    <li><b>🎚️ სირთულე</b> — თამაშის დასაწყისში ირჩევ: მარტივი (ეკიპაჟი 10-ს ჭამს) ან რთული (14-ს).</li>
-    <li><b>📊 შედეგი</b> — ბოლოს დაბეჭდე, რამდენი დღე გაძელი და რამდენი რესურსი დაგრჩა.</li>
+    <li>🔬 <code>Lab : Module</code> — 5 ⚡ → +1 მეცნიერების ქულა. <b>არ</b> უმჯობესდება. დაამატე მასივში — ციკლი არ იცვლება!</li>
+    <li>☄️ მეტეორი — <code>Random</code>-ით ზოგ დღეს −15 ⚡</li>
+    <li>🎚️ სირთულე — დასაწყისში არჩევა: ეკიპაჟი 10-ს ჭამს ან 14-ს</li>
   </ul>
 </section>
 
 <section>
-  <h2>🧩 სად რომელი პრინციპი გამოიყენე</h2>
-  <table>
-    <tr><th>პრინციპი</th><th>სად</th><th>რატომ</th></tr>
-    <tr><td>ინკაფსულაცია</td><td><code>Station</code>: <code>private set</code> + მეთოდები</td><td>რესურსი ვერ გახდება 9999 ან მინუსი</td></tr>
-    <tr><td>მემკვიდრეობა</td><td><code>Reactor : Module</code>, <code>Greenhouse : Module</code></td><td><code>Name</code> და კონსტრუქტორი ერთხელ იწერება</td></tr>
-    <tr><td>აბსტრაქცია</td><td><code>abstract class Module</code>, <code>abstract Work</code></td><td>„უბრალოდ მოდული“ არ არსებობს; ყველა ვალდებულია, რომ იმუშაოს</td></tr>
-    <tr><td>პოლიმორფიზმი</td><td><code>foreach (Module m in modules) m.Work(...)</code></td><td>ერთი ციკლი — ყველა თავისებურად; ახალი მოდული ციკლს არ ცვლის</td></tr>
-    <tr><td>ინტერფეისი</td><td><code>IUpgradeable</code></td><td>„შეუძლია გაუმჯობესება“ — უნარი, არა მშობელი</td></tr>
-  </table>
-</section>
-
-<section>
-  <h2>🧯 ხშირი შეცდომები</h2>
+  <h2>🧯 თუ წითელი ხაზია</h2>
   <ul>
-    <li><b>„does not implement inherited abstract member“</b> — შვილს <code>override void Work</code> აკლია.</li>
-    <li><b>„There is no argument given that corresponds to the required parameter 'name'“</b> — შვილის კონსტრუქტორს <code>: base("სახელი")</code> აკლია.</li>
-    <li><b>„does not implement interface member“</b> — ინტერფეისის ორივე მეთოდი უნდა დაწერო და ორივე <code>public</code>.</li>
-    <li><b>„The set accessor is inaccessible“</b> — <code>Program.cs</code>-იდან <code>Energy</code>-ს პირდაპირ ცვლი. გამოიყენე სადგურის მეთოდი.</li>
-    <li><b>სათბური საკვებს მაინც იძლევა, ენერგია რომ არ აქვს</b> — <code>AddFood</code> უნდა იყოს <code>if (station.UseEnergy(10))</code>-ის <b>შიგნით</b>.</li>
+    <li><b>does not implement inherited abstract member</b> — შვილს <code>override Work</code> აკლია</li>
+    <li><b>There is no argument given…</b> — შვილის კონსტრუქტორს <code>: base("სახელი")</code> აკლია</li>
+    <li><b>does not implement interface member</b> — ინტერფეისის მეთოდი აკლია ან <code>public</code> არ არის</li>
+    <li><b>set accessor is inaccessible</b> — რესურსს პირდაპირ ცვლი; გამოიყენე სადგურის მეთოდი</li>
   </ul>
 </section>
 
-<section>
-  <h2>✅ საბოლოოდ შეამოწმე თავი</h2>
-  <ul class="check">
-    <li>ყოველი კლასი ცალკე ფაილშია</li>
-    <li><code>Program.cs</code>-იდან ენერგიას და საკვებს პირდაპირ ვერ შეცვლი</li>
-    <li><code>new Module(...)</code> არ კომპილირდება</li>
-    <li>მოდულები ერთი <code>foreach</code>-ით მუშაობენ</li>
-    <li>გაუმჯობესების გარეშე თამაში მე-10 დღეს წაგებით მთავრდება</li>
-    <li>სწორი გაუმჯობესებით თამაში იგება 🎉</li>
-    <li>არასწორი შეყვანა (მაგ. „abc“) პროგრამას არ აჩერებს</li>
-  </ul>
-</section>
-
+<script>
+(() => {
+  const screen = document.getElementById('screen'), form = document.getElementById('form'), inp = document.getElementById('inp');
+  let s, mode;
+  const out = (t, cls = '') => { const d = document.createElement('div'); if (cls) d.className = cls; d.textContent = t; screen.appendChild(d); screen.scrollTop = screen.scrollHeight; };
+  const upgrades = () => [
+    { info: () => `რეაქტორი: ${s.power} ⚡ → ${s.power + 10} ⚡`, up: () => s.power += 10 },
+    { info: () => `სათბური: ${s.harvest} 🍞 → ${s.harvest + 4} 🍞`, up: () => s.harvest += 4 }
+  ];
+  function menu() {
+    if (s.day > 10 || s.food <= 0) return end();
+    out(`=== დღე ${s.day} ===  ⚡ ${s.energy}  🍞 ${s.food}`, 'h');
+    out('1) შემდეგი დღე  2) გაუმჯობესება (40 ⚡)');
+    mode = 'menu';
+  }
+  function end() {
+    out('');
+    if (s.food > 0) out('🎉 სადგური გადარჩა!', 'g'); else out('💀 საკვები გათავდა', 'r');
+    out('თამაში დასრულდა. „↺ თავიდან“ — ახლიდან სათამაშოდ.', 'm');
+    mode = 'over'; inp.disabled = true;
+  }
+  function nextDay() {
+    s.energy += s.power; out(`რეაქტორი: +${s.power} ⚡`);
+    if (s.energy >= 10) { s.energy -= 10; s.food += s.harvest; }
+    out(`სათბური: -10 ⚡, +${s.harvest} 🍞`);
+    s.food = Math.max(0, s.food - 12);
+    s.day++;
+    menu();
+  }
+  function input(v) {
+    out('> ' + v, 'u');
+    if (mode === 'menu') {
+      if (v === '1') nextDay();
+      else if (v === '2') { upgrades().forEach((u, i) => out(`${i + 1}) ${u.info()}`)); mode = 'pick'; }
+      else { out('აირჩიე 1 ან 2', 'r'); menu(); }
+    } else if (mode === 'pick') {
+      const n = /^\d+$/.test(v) ? +v : NaN, list = upgrades();
+      if (!(n >= 1 && n <= list.length)) out('ასეთი ნომერი არ არის', 'r');
+      else if (s.energy < 40) out('ენერგია არ კმარა', 'r');
+      else { s.energy -= 40; list[n - 1].up(); out('გაუმჯობესდა!', 'g'); }
+      menu();
+    }
+  }
+  function start() {
+    s = { energy: 30, food: 40, day: 1, power: 20, harvest: 8 };
+    screen.innerHTML = ''; form.hidden = false; inp.disabled = false; inp.value = ''; inp.focus();
+    menu();
+  }
+  document.getElementById('play').addEventListener('click', start);
+  document.getElementById('again').addEventListener('click', start);
+  form.addEventListener('submit', e => { e.preventDefault(); const v = inp.value.trim(); inp.value = ''; if (mode !== 'over') input(v); inp.focus(); });
+})();
+</script>
 </main></body>
 </html>
